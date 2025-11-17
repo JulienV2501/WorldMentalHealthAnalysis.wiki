@@ -23,17 +23,31 @@ Le projet repose principalement sur le dataset "Mental Health" publié sur Kaggl
 
 Les différents troubles sont exprimés sous forme de part de la population (en %), sans distinction de genre et selon des valeurs dites "age-standardized". Cette standardisation permet de comparer les pays indépendamment de leur structure démographique.
 
-Selon la source des données, chaque valeur correspond à une estimation annuelle de la proportion de personnes touchées par un trouble donné, qu’elles aient été diagnostiquées ou non, basée sur des enquêtes représentatives, des données médicales et des modèles statistiques.
+Selon la source des données, chaque valeur correspond à une estimation annuelle de la proportion de personnes affectées par un trouble donné, diagnostiquées ou non, obtenue à partir d’enquêtes représentatives, de données médicales et de modèles statistiques.
 
 ## Données complémentaires
 
-# Intention, message à transmettre, public
+### Taux de chômage
+
+La donnée utilisée est le taux de chômage total fourni par l’International Labour Organization (ILO) et diffusé par la World Bank <a href="#ref3">[3]</a>.
+
+Selon la documentation de Databank <a href="#ref4">[4]</a>, ce taux mesure la part de la population active qui est sans emploi mais disponible pour travailler et à la recherche d’un emploi. Il s’exprime en pourcentage de la force de travail totale. 
+
+Les valeurs publiées correspondent à des estimations modélisées par l’ILO afin de permettre la comparaison internationale, notamment en complétant les données nationales manquantes à l’aide de modèles statistiques <a href="#ref5">[5]</a>.
+
+Le taux de chômage est un indicateur socio-économique majeur susceptible d’avoir un lien avec la santé mentale. Le chômage pourrait augmenter la prévalence de troubles psychologiques (anxiété, dépression, etc.). Ainsi en l’intégrant, l’application permet d’explorer des corrélations entre santé mentale et situation de l’emploi pour enrichir l'analyse.
+
+### Indicateur de liberté
+
+# Intention et public cible
 
 # Représentation
 
 # Présentation et interaction
 
 # Critique des outils utilisés
+
+# Limites des données
 
 # Conclusion
 
@@ -42,3 +56,9 @@ Selon la source des données, chaque valeur correspond à une estimation annuell
 <a id="ref1" href="#ref1">[1]</a> Saloni Dattani, Lucas Rodés-Guirao, Hannah Ritchie, and Max Roser (2023) - “Mental Health” Published online at OurWorldinData.org. Retrieved from: 'https://ourworldindata.org/mental-health' [Online Resource]
 
 <a id="ref2" href="#ref2">[2]</a> https://www.kaggle.com/datasets/imtkaggleteam/mental-health
+
+<a id="ref3" href="#ref3">[3]</a> https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS
+
+<a id="ref4" href="#ref4">[4]</a> https://databank.worldbank.org/metadataglossary/world-development-indicators/series/SL.UEM.TOTL.ZS
+
+<a id="ref5" href="#ref5">[5]</a> https://ilostat.ilo.org/methods/concepts-and-definitions/ilo-modelled-estimates/
