@@ -6,7 +6,8 @@ Comprendre les dynamiques associées aux troubles psychologiques est complexe ca
 
 Ce projet s’inscrit dans le cadre du cours de Visualisation de l’Information et vise à développer une application interactive avec le framework Dash, permettant d’explorer l’évolution mondiale de divers troubles de santé mentale.
 
-Afin d’enrichir l’analyse et de contextualiser les tendances observées, plusieurs sources de données complémentaires sont intégrées afin de représenter des facteurs potentiellement associés à la santé mentale. L’application combine une carte mondiale interactive avec des graphiques comparatifs et corrélatifs permettant d’explorer les relations possibles entre ces facteurs et les indicateurs de santé mentale.
+# Intention et public cible
+
 
 L’objectif de cette démarche n’est pas de produire des conclusions causales, mais de proposer un outil d’exploration permettant d’identifier des motifs récurrents ou des pistes d’analyse pertinentes. Les tendances mises en évidence par les visualisations sont destinées à servir de point de départ à des analyses plus approfondies par les utilisateurs ou les experts du domaine.
 
@@ -38,8 +39,6 @@ Les valeurs publiées correspondent à des estimations modélisées par l’ILO 
 Le taux de chômage est un indicateur socio-économique majeur susceptible d’avoir un lien avec la santé mentale. Le chômage pourrait augmenter la prévalence de troubles psychologiques (anxiété, dépression, etc.). Ainsi en l’intégrant, l’application permet d’explorer des corrélations entre santé mentale et situation de l’emploi pour enrichir l'analyse.
 
 ### Indicateur de liberté
-
-# Intention et public cible
 
 # Représentation
 
