@@ -33,6 +33,12 @@ Les différents troubles sont exprimés sous forme de part de la population (en 
 
 Selon la source des données, chaque valeur correspond à une estimation annuelle de la proportion de personnes affectées par un trouble donné, diagnostiquées ou non, obtenue à partir d'enquêtes représentatives, de données médicales et de modèles statistiques.
 
+Ce dataset a été retenu comme source principale car il présente plusieurs avantages pour une analyse visuelle globale des troubles psychologiques :
+- Une couverture mondiale et temporelle exceptionnelle, avec plus de 200 pays sur près de 30 années.
+- Des données standardisées et comparables entre pays.
+- Une variété de troubles bien définis.
+- Une source initiale (IHME) fiable et reconnue scientifiquement.
+
 ## Données complémentaires
 
 ### Taux de chômage
@@ -47,6 +53,14 @@ Le taux de chômage est un indicateur socio-économique majeur susceptible d'avo
 
 ### Indicateur de liberté
 
+La base de données « Human Freedom Index 2024 » (HFI) <a href="#ref6">[6]</a>, publiée par le Cato Institute en collaboration avec le Fraser Institute, propose une mesure globale de la liberté humaine dans le monde. 
+
+Les données couvrent environ 165 juridictions et représentent près de 98 % de la population mondiale. Elle repose sur 86 indicateurs de liberté personnelle et économique, répartis dans des domaines tels que l’état de droit, la sécurité, la liberté de mouvement, la liberté de religion, l’expression, les relations personnelles ou encore la liberté économique. Ces différents indicateurs sont agrégés pour former un score global HFI allant de 0 à 10, où 10 représente le niveau de liberté maximal. 
+
+Le Human Freedom Index fournit un contexte socio-politique de liberté intéressant à croiser avec la santé mentale. Il permet d’explorer si des niveaux de liberté différents sont associés à des tendances observables dans les troubles de santé mentale.
+
+Dans le cadre de ce projet, seul le score aggrégés HFI est utilisé pour des raisons de simplicité, de faisabilité dans le temps et afin de laisser de la place à d’autres indicateurs externes. Toutefois, étant donné que l’indice est composite, il peut cacher des disparités internes. Une piste d'approfondissement serait de faire une analyse plus détaillée afin d'identifier quels indicateurs du HFI sont les plus fortement corrélés avec les troubles psychologiques du dataset principal.
+
 # Représentation
 
 # Présentation et interaction
@@ -54,6 +68,12 @@ Le taux de chômage est un indicateur socio-économique majeur susceptible d'avo
 # Critique des outils utilisés
 
 # Limites des données
+
+Bien que le dataset principal offre plusieurs indicateurs permettant plusieurs axes d’analyse, il présente une limite importante qui est la faible variabilité des valeurs au fil du temps. En effet, pour la plupart des pays et des troubles, les proportions de population affectée restent relativement stables d’une année à l’autre.
+
+Cette caractéristique constitue en soi une information pertinente du point de vue de la santé publique, mais elle limite l’intérêt de certaines visualisations qui reposent sur des variations temporelles. Par exemple, l’utilisation de boxplots ou de violinplots pour illustrer l’évolution de la distribution des valeurs sur plusieurs années n’a pas produit de résultats concluants. Les graphiques reflétaient principalement cette stabilité qui est déjà visible dans la visualisation présentant la moyenne annuelle de chaque trouble.
+
+Ainsi, la faible variation des données dans le temps limite l’usage de certaines représentations, mais n’empêche pas l’exploration de différences régionales, de comparaisons entre troubles ou de relations avec d’autres facteurs socio-économiques.
 
 # Conclusion
 
@@ -68,3 +88,5 @@ Le taux de chômage est un indicateur socio-économique majeur susceptible d'avo
 <a id="ref4" href="#ref4">[4]</a> https://databank.worldbank.org/metadataglossary/world-development-indicators/series/SL.UEM.TOTL.ZS
 
 <a id="ref5" href="#ref5">[5]</a> https://ilostat.ilo.org/methods/concepts-and-definitions/ilo-modelled-estimates/
+
+<a id="ref6" href="#ref6">[6]</a> https://www.cato.org/human-freedom-index/2024
