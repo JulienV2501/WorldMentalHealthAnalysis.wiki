@@ -83,7 +83,7 @@ Dans le cadre de ce projet, seul le score aggrégés HFI est utilisé pour des r
 
 Bien que le dataset principal offre plusieurs indicateurs permettant plusieurs axes d’analyse, il présente une limite importante qui est la faible variabilité des valeurs au fil du temps. En effet, pour la plupart des pays et des troubles, les proportions de population affectée restent relativement stables d’une année à l’autre.
 
-Cette caractéristique constitue en soi une information pertinente du point de vue de la santé publique, mais elle limite l’intérêt de certaines visualisations qui reposent sur des variations temporelles. Par exemple, l’utilisation de boxplots ou de violinplots pour illustrer l’évolution de la distribution des valeurs sur plusieurs années n’a pas produit de résultats concluants. Les graphiques reflétaient principalement cette stabilité qui est déjà visible dans la visualisation présentant la moyenne annuelle de chaque trouble.
+Cette caractéristique constitue en soi une information pertinente du point de vue de la santé publique, mais elle limite l’intérêt de certaines visualisations qui reposent sur des variations temporelles. Par exemple, l’utilisation de boxplots ou même un ridgeline plot (succession de courbes KDE) pour illustrer l’évolution de la distribution des valeurs sur plusieurs années n’a pas produit de résultats concluants. Les graphiques reflétaient principalement cette stabilité qui est déjà visible dans la visualisation présentant la moyenne annuelle de chaque trouble.
 
 Ainsi, la faible variation des données dans le temps limite l’usage de certaines représentations, mais n’empêche pas l’exploration de différences régionales, de comparaisons entre troubles ou de relations avec d’autres facteurs socio-économiques.
 
