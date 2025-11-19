@@ -18,11 +18,23 @@ L'application s'adresse principalement aux organisations actives dans le domaine
 
 Bien que l'application ait été pensée pour rester simple et lisible, une certaine familiarité avec l'analyse de données constitue un atout pour interpréter pleinement les visualisations proposées.
 
+# Etat de l'art
+
+Plusieurs initiatives proposent déjà des visualisations interactives sur la santé mentale à l’échelle mondiale, souvent à partir des mêmes sources de données que celles utilisées dans ce projet. 
+
+La plateforme Our World in Data (OWID) consacre notamment une page entière à la santé mentale, avec de nombreux graphiques interactifs sur la prévalence des troubles psychologiques <a href="#ref1">[1]</a>. OWID propose entre autre des cartes et séries temporelles de prévalence pour différents troubles, ainsi que quelques graphiques croisant santé mentale et contexte économique, par exemple prévalence des troubles dépressifs ou anxieux en fonction du PIB par habitant. Ces éléments se rapprochent fortement de l’objectif de ce projet, dans la mesure où ils exploitent le même type de données (prévalence standardisée par pays) et introduisent déjà une première dimension de contexte socio-économique.
+
+D’autres acteurs institutionnels proposent des tableaux de bord qui montre l’évolution d’indicateurs officiels comme c'est le cas pour le page Countdown for Global Mental Health 2030 de l’UNICEF <a href="#ref2">[2]</a> qui rassemble des indicateurs de santé mentale pour différents pays, avec une interface interactive plutôt pensée pour un contexte politique.
+
+Bien que ces plateformes montrent qu’il existe déjà de nombreuses visualisations sur la santé mentale mondiale, elles présentent plusieurs limites par rapport à l’objectif spécifique de ce projet:
+- Les tableaux de bord existants sont principalement conçus pour le suivi d’indicateurs de politique de santé (ressources, couverture, plans nationaux), plutôt que pour l’analyse visuelle des relations entre prévalence des troubles et un ensemble de facteurs socio-économiques externes.
+- Les visualisations sont souvent centrées sur un seul type de contexte à la fois (par exemple : prévalence vs PIB par habitant), sans combiner plusieurs indicateurs socio-économiques dans un même environnement exploratoire.
+
 # Choix des données
 
 ## Données principales
 
-Le projet repose principalement sur le dataset "Mental Health" publié sur Kaggle <a href="#ref2">[2]</a>, qui regroupe un ensemble d'indicateurs épidémiologiques fournis initialement par l'Institute for Health Metrics and Evaluation (IHME). Les données couvrent plus de 200 pays, sur une période allant de 1990 à 2019, et incluent divers troubles psychologiques tels que :
+Le projet repose principalement sur le dataset "Mental Health" publié sur Kaggle <a href="#ref3">[3]</a>, qui regroupe un ensemble d'indicateurs épidémiologiques fournis initialement par l'Institute for Health Metrics and Evaluation (IHME). Les données couvrent plus de 200 pays, sur une période allant de 1990 à 2019, et incluent divers troubles psychologiques tels que :
 - anxiété
 - dépression
 - trouble bipolaire
@@ -43,17 +55,17 @@ Ce dataset a été retenu comme source principale car il présente plusieurs ava
 
 ### Taux de chômage
 
-La donnée utilisée est le taux de chômage total fourni par l'International Labour Organization (ILO) et diffusé par la World Bank <a href="#ref3">[3]</a>.
+La donnée utilisée est le taux de chômage total fourni par l'International Labour Organization (ILO) et diffusé par la World Bank <a href="#ref4">[4]</a>.
 
-Selon la documentation de Databank <a href="#ref4">[4]</a>, ce taux mesure la part de la population active qui est sans emploi mais disponible pour travailler et à la recherche d'un emploi. Il s'exprime en pourcentage de la force de travail totale. 
+Selon la documentation de Databank <a href="#ref5">[5]</a>, ce taux mesure la part de la population active qui est sans emploi mais disponible pour travailler et à la recherche d'un emploi. Il s'exprime en pourcentage de la force de travail totale. 
 
-Les valeurs publiées correspondent à des estimations modélisées par l'ILO afin de permettre la comparaison internationale, notamment en complétant les données nationales manquantes à l'aide de modèles statistiques <a href="#ref5">[5]</a>.
+Les valeurs publiées correspondent à des estimations modélisées par l'ILO afin de permettre la comparaison internationale, notamment en complétant les données nationales manquantes à l'aide de modèles statistiques <a href="#ref6">[6]</a>.
 
 Le taux de chômage est un indicateur socio-économique majeur susceptible d'avoir un lien avec la santé mentale. Le chômage pourrait augmenter la prévalence de troubles psychologiques (anxiété, dépression, etc.). Ainsi en l'intégrant, l'application permet d'explorer des corrélations entre santé mentale et situation de l'emploi pour enrichir l'analyse.
 
 ### Indicateur de liberté
 
-La base de données « Human Freedom Index 2024 » (HFI) <a href="#ref6">[6]</a>, publiée par le Cato Institute en collaboration avec le Fraser Institute, propose une mesure globale de la liberté humaine dans le monde. 
+La base de données « Human Freedom Index 2024 » (HFI) <a href="#ref7">[7]</a>, publiée par le Cato Institute en collaboration avec le Fraser Institute, propose une mesure globale de la liberté humaine dans le monde. 
 
 Les données couvrent environ 165 juridictions et représentent près de 98 % de la population mondiale. Elle repose sur 86 indicateurs de liberté personnelle et économique, répartis dans des domaines tels que l’état de droit, la sécurité, la liberté de mouvement, la liberté de religion, l’expression, les relations personnelles ou encore la liberté économique. Ces différents indicateurs sont agrégés pour former un score global HFI allant de 0 à 10, où 10 représente le niveau de liberté maximal. 
 
@@ -81,12 +93,14 @@ Ainsi, la faible variation des données dans le temps limite l’usage de certai
 
 <a id="ref1" href="#ref1">[1]</a> Saloni Dattani, Lucas Rodés-Guirao, Hannah Ritchie, and Max Roser (2023) - “Mental Health” Published online at OurWorldinData.org. Retrieved from: 'https://ourworldindata.org/mental-health' [Online Resource]
 
-<a id="ref2" href="#ref2">[2]</a> https://www.kaggle.com/datasets/imtkaggleteam/mental-health
+<a id="ref2" href="#ref2">[2]</a> https://data.unicef.org/resources/countdown-for-global-mental-health-2030-dashboard/
 
-<a id="ref3" href="#ref3">[3]</a> https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS
+<a id="ref3" href="#ref3">[3]</a> https://www.kaggle.com/datasets/imtkaggleteam/mental-health
 
-<a id="ref4" href="#ref4">[4]</a> https://databank.worldbank.org/metadataglossary/world-development-indicators/series/SL.UEM.TOTL.ZS
+<a id="ref4" href="#ref4">[4]</a> https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS
 
-<a id="ref5" href="#ref5">[5]</a> https://ilostat.ilo.org/methods/concepts-and-definitions/ilo-modelled-estimates/
+<a id="ref5" href="#ref5">[5]</a> https://databank.worldbank.org/metadataglossary/world-development-indicators/series/SL.UEM.TOTL.ZS
 
-<a id="ref6" href="#ref6">[6]</a> https://www.cato.org/human-freedom-index/2024
+<a id="ref6" href="#ref6">[6]</a> https://ilostat.ilo.org/methods/concepts-and-definitions/ilo-modelled-estimates/
+
+<a id="ref7" href="#ref7">[7]</a> https://www.cato.org/human-freedom-index/2024
