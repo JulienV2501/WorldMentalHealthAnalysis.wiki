@@ -71,7 +71,23 @@ Les données couvrent environ 165 juridictions et représentent près de 98 % de
 
 Le Human Freedom Index fournit un contexte socio-politique de liberté intéressant à croiser avec la santé mentale. Il permet d’explorer si des niveaux de liberté différents sont associés à des tendances observables dans les troubles de santé mentale.
 
-Dans le cadre de ce projet, seul le score aggrégés HFI est utilisé pour des raisons de simplicité, de faisabilité dans le temps et afin de laisser de la place à d’autres indicateurs externes. Toutefois, étant donné que l’indice est composite, il peut cacher des disparités internes. Une piste d'approfondissement serait de faire une analyse plus détaillée afin d'identifier quels indicateurs du HFI sont les plus fortement corrélés avec les troubles psychologiques du dataset principal.
+Dans le cadre de ce projet, seul le score aggrégés HFI est utilisé pour des raisons de simplicité, de faisabilité dans le temps et afin de laisser de la place à d’autres indicateurs externes. Toutefois, étant donné que l’indice est composite, il peut cacher des disparités internes. Une piste d’approfondissement consisterait à analyser individuellement les composantes du HFI pour observer leurs dynamiques respectives par rapport aux indicateurs de santé mentale.
+
+### Consommation d'alcool
+
+Le dataset "Total alcohol consumption per capita" publié par Our World in Data <a href="#ref8">[8]</a> fournit des estimations annuelles de la consommation d’alcool pure (en litres) par personne âgée de 15 ans et plus. Les données, disponibles pour un grand nombre de pays et sur plusieurs décennies, permettent de suivre l’évolution globale des niveaux de consommation d’alcool.
+
+Ce dataset est ajouté au projet comme indicateur complémentaire destiné à enrichir l’analyse exploratoire. Il offre une variable supplémentaire permettant de comparer différents pays selon un axe comportemental additionnel et d’examiner comment les habitudes de consommation évoluent en parallèle des indicateurs liés à la santé mentale.
+
+Même si l’unité "litres d’alcool pur par habitant" est difficile à interpréter intuitivement, cela n’a pas d’impact majeur dans le cadre de ce projet, car l’analyse se concentre sur des tendances relatives et des variations entre pays plutôt que sur l’interprétation directe de valeurs absolues.
+
+### Egalité des genres
+
+Le dataset Gender Inequality Index (GII) publié par Our World in Data <a href="#ref9">[9]</a>, fournit des estimations annuelles pour de nombreux pays de l’indice mesurant les inégalités des genres dans trois dimensions : santé reproductive, autonomisation et marché du travail. L’indice varie de 0 (égalité complète) à 1 (inégalités maximales).
+
+Ce dataset est intégré au projet comme variable complémentaire afin d’examiner comment un indicateur de disparité de genre se positionne par rapport aux données de santé mentale dans une analyse exploratoire.
+
+L’indice GII est une mesure agrégée. Il peut donc masquer des variations internes importantes entre composantes, ce qui limite la précision des interprétations. Comme pour le HFI, une piste d’exploration future serait d’étudier ces dimensions séparément afin de déterminer si certaines d’entre elles présentent des tendances plus marquées lorsqu’elles sont confrontées aux indicateurs de santé mentale.
 
 # Représentation
 
@@ -104,3 +120,7 @@ Ainsi, la faible variation des données dans le temps limite l’usage de certai
 <a id="ref6" href="#ref6">[6]</a> https://ilostat.ilo.org/methods/concepts-and-definitions/ilo-modelled-estimates/
 
 <a id="ref7" href="#ref7">[7]</a> https://www.cato.org/human-freedom-index/2024
+
+<a id="ref8" href="#ref8">[8]</a> https://ourworldindata.org/grapher/total-alcohol-consumption-per-capita-litres-of-pure-alcohol
+
+<a id="ref9" href="#ref9">[9]</a> https://ourworldindata.org/grapher/gender-inequality-index-from-the-human-development-report
