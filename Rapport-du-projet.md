@@ -97,11 +97,17 @@ L’indice GII est une mesure agrégée. Il peut donc masquer des variations int
 
 # Limites des données
 
+## Manque de variabilité dans les données
+
 Bien que le dataset principal offre plusieurs indicateurs permettant plusieurs axes d’analyse, il présente une limite importante qui est la faible variabilité des valeurs au fil du temps. En effet, pour la plupart des pays et des troubles, les proportions de population affectée restent relativement stables d’une année à l’autre.
 
 Cette caractéristique constitue en soi une information pertinente du point de vue de la santé publique, mais elle limite l’intérêt de certaines visualisations qui reposent sur des variations temporelles. Par exemple, l’utilisation de boxplots ou même un ridgeline plot (succession de courbes KDE) pour illustrer l’évolution de la distribution des valeurs sur plusieurs années n’a pas produit de résultats concluants. Les graphiques reflétaient principalement cette stabilité qui est déjà visible dans la visualisation présentant la moyenne annuelle de chaque trouble.
 
 Ainsi, la faible variation des données dans le temps limite l’usage de certaines représentations, mais n’empêche pas l’exploration de différences régionales, de comparaisons entre troubles ou de relations avec d’autres facteurs socio-économiques.
+
+## Collecte des données incomplètes
+
+Dans les datasets complémentaires, certains pays ne donnent pas d'indication sur tous les indices socio-économique avancés et par conséquent rendent certaines figures telles que le radar chart incomplètes. Toutefois, même si ceci ne met pas en valeur la visualisation en elle-même, cela reflète tout de même une information essentielle pour les lecteurs, à savoir l'inégalité dans la collecte des données entre les pays.
 
 # Conclusion
 
