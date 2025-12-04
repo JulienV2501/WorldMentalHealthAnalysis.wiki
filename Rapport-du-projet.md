@@ -91,6 +91,50 @@ L’indice GII est une mesure agrégée. Il peut donc masquer des variations int
 
 # Représentation
 
+Les visualisations utilisées dans ce projet ont été choisies afin de mettre en évidence différents aspects des données: 
+* la distribution géographique
+* les variations temporelles
+* les comparaisons entre pays
+* les relations entre indicateurs socio-économiques et santé mentale. 
+
+Chaque type de graphique a été sélectionné en fonction de la structure des données et de la nature des questions exploratoires.
+
+## Carte choroplèthe
+
+Une carte mondiale interactive est utilisée pour représenter la prévalence d’un trouble donné à une année précise. La couleur constitue le canal visuel principal et permet d’encoder la proportion de population affectée. La carte permet donc d'avoir une vue globale de la distribution géographique des troubles.
+
+Ce choix de représentation est adapté, car :
+* Les différences régionales sont facilement perceptibles.
+* L’utilisateur peut rapidement identifier les zones les plus affectées.
+* La carte tire parti de données standardisées par pays ce qui permet les comparaisons entre pays.
+
+L’utilisation d’un slider temporel facilite l’exploration dynamique de l’évolution des niveaux de prévalence d’année en année. La carte sert ainsi d'introduction visuelle globale des données.
+
+## Bar charts comparatifs
+
+Deux premiers bar charts permettent d’examiner les moyennes de prévalence par continent et par groupe de revenu. La position verticale encode la valeur moyenne de prévalence, tandis que la couleur distingue les différentes catégories, ce qui facilite la lecture comparative.
+
+Ces représentations servent de complément direct à la carte qui se situe au-dessus qui montre la distribution détaillée par pays, alors que les bar charts offrent une vue agrégée. Ceci permet de résumer les tendances générales et comparer plus facilement des ensembles de pays.
+
+Le troisième bar chart met en évidence les pays les plus et les moins affectés, permettant de visualiser les extrêmes globaux pour un trouble donné.
+
+## Séries temporelles
+
+Pour analyser l’évolution des troubles dans le temps pour un (ou deux) pays choisi(s), des line charts sont utilisés. Cette représentation est appropriée pour des données longitudinales car elle permet :
+* D'encoder le temps en position sur l'axe x.
+* D'encoder le pourcentage de la population affecté sur l'axe y.
+* De comparer deux pays sur les même graphes.
+
+Les lignes colorées permettent de suivre simultanément plusieurs pays et facilite la comparaison même lorsque les variations annuelles sont faibles. Cette représentation met ainsi en évidence les tendances globales et les différences entre pays.
+
+## Diagramme radar
+
+Le radar chart permet la comparaison multidimensionnelle des pays. Le radar chart synthétise plusieurs indicateurs socio-économiques et lié à la santé mentale. Cette représentation permet de montrer le "profil" structurel de chaque pays et les comparer entre pays.
+
+Le radar chart permet une comparaison multidimensionnelle entre pays en synthétisant plusieurs indicateurs socio-économiques et sanitaires. Cette représentation offre une vue d’ensemble du profil structurel de chaque pays en mettant en évidence leurs valeurs relatives sur différentes dimensions.
+
+Le radar chart est adapté pour comparer visuellement deux pays, car il montre immédiatement leurs similarités, leurs différences et leurs éventuels déséquilibres entre dimensions.
+
 # Présentation et interaction
 
 # Critique des outils utilisés
