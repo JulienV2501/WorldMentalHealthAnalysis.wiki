@@ -180,7 +180,7 @@ L’ensemble des représentations forme un dispositif visuel permettant d’expl
 L’application repose sur une interface interactive permettant aux utilisateurs d’explorer les données de manière flexible et guidée. La structure générale du tableau de bord a été conçue pour rester lisible tout en proposant un plusieurs possibilités d’analyse. L’approche privilégiée est progressive. L’utilisateur commence par une vue globale, puis peut affiner l’exploration en suivant le "fil rouge" naturellement proposé et en manipulant différents filtres, comparaisons et graphiques.
 
 ## Structure générale de l'application
-L’interface est divisée en plusieurs sections thématiques proposés dans un ordre ascendant du niveau de détail que ces sections mettent en valeur.
+L’interface est divisée en plusieurs sections thématiques proposés dans un ordre ascendant du niveau de détail.
 
 1. Vue mondiale des troubles psychologiques
 > * Carte interactive et sélection de troubles / années.
@@ -196,6 +196,18 @@ L’interface est divisée en plusieurs sections thématiques proposés dans un 
 > * Scatter plots par indicateur externe.
 > * Évolution temporelle des coefficients de corrélation.
 > * Matrice de corrélation.
+
+## Contrôles interactifs
+
+L’application repose sur plusieurs composants interactifs Dash, permettant aux utilisateurs de contrôler entièrement ce qu’ils visualisent.
+
+### Filtres
+
+Pour chaque sections de l'application il est possible de filtrer l'information à afficher avec:
+- Un dropdown (choix unique ou multi) qui permet de sélectionner le trouble analysé (sauf pour la partie corrélations).
+- Un slider temporel permet de choisir l’année affichée sur la carte.
+
+## Interactions graphiques
 
 # Critique des outils utilisés
 
