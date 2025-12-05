@@ -201,13 +201,27 @@ L’interface est divisée en plusieurs sections thématiques proposés dans un 
 
 L’application repose sur plusieurs composants interactifs Dash, permettant aux utilisateurs de contrôler entièrement ce qu’ils visualisent.
 
-### Filtres
-
 Pour chaque sections de l'application il est possible de filtrer l'information à afficher avec:
-- Un dropdown (choix unique ou multi) qui permet de sélectionner le trouble analysé (sauf pour la partie corrélations).
-- Un slider temporel permet de choisir l’année affichée sur la carte.
+* Un dropdown (choix unique ou multi) qui permet de sélectionner le trouble analysé (sauf pour la partie corrélations).
+* Un slider temporel qui permet de choisir l’année affichée sur les différents graphes.
+* Des dropdown à choix unique qui permettent de sélectionner les pays à analysés (dans la partie d'analyse temporelles)
 
 ## Interactions graphiques
+
+En plus des contrôles interactifs, les graphiques intègrent des interactions offertes par Plotly :
+* **Hover** pour afficher les valeurs exactes (pays, année, pourcentage, score).
+* **Zoom** pour examiner des régions spécifiques.
+* **Pan** sur les graphiques temporels.
+* **Sélection** directe de séries via la légende (clic pour montrer/cacher une ligne).
+
+Ces interactions rendent l’exploration beaucoup plus intuitive, sans nécessité de manipulations complexes ou de lecture d’un guide utilisateur.
+
+## Avantages du modèle interactif
+
+L’interactivité de l'application apporte plusieurs bénéfices comme :
+* Flexibilité : l'utilisateur construit sa propre exploration.
+* Adaptabilité : les mêmes visualisations peuvent illustrer des usages différents selon les réglages. Par exemple, les graphes d'analyses temporelles est une analyse de tendance interce lorsqu'un seul pays est sélectionné et peut devenir un outil comparative lorsqu'un deuxième pays est sélectionné.
+* Compréhension progressive : les interactions aident à révéler des motifs invisibles dans une vue statique.
 
 # Critique des outils utilisés
 
