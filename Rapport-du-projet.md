@@ -180,7 +180,8 @@ L’ensemble des représentations forme un dispositif visuel permettant d’expl
 L’application repose sur une interface interactive permettant aux utilisateurs d’explorer les données de manière flexible et guidée. La structure générale du tableau de bord a été conçue pour rester lisible tout en proposant un plusieurs possibilités d’analyse. L’approche privilégiée est progressive. L’utilisateur commence par une vue globale, puis peut affiner l’exploration en suivant le "fil rouge" naturellement proposé et en manipulant différents filtres, comparaisons et graphiques.
 
 ## Structure générale de l'application
-L’interface est divisée en plusieurs sections thématiques proposés dans un ordre ascendant du niveau de détail.
+
+L’interface est organisée en plusieurs sections thématiques, présentées dans un ordre allant du plus général au plus détaillé :
 
 1. Vue mondiale des troubles psychologiques
 > * Carte interactive et sélection de troubles / années.
@@ -201,27 +202,26 @@ L’interface est divisée en plusieurs sections thématiques proposés dans un 
 
 L’application repose sur plusieurs composants interactifs Dash, permettant aux utilisateurs de contrôler entièrement ce qu’ils visualisent.
 
-Pour chaque sections de l'application il est possible de filtrer l'information à afficher avec:
-* Un dropdown (choix unique ou multi) qui permet de sélectionner le trouble analysé (sauf pour la partie corrélations).
-* Un slider temporel qui permet de choisir l’année affichée sur les différents graphes.
-* Des dropdown à choix unique qui permettent de sélectionner les pays à analysés (dans la partie d'analyse temporelles)
+* Dropdowns (choix unique ou multiple) qui permettent de sélectionner les troubles analysés (excepté pour la section corrélations).
+* Sliders temporels qui permettent de choisir l’année affichée sur les différents graphes.
+* Dropdowns de sélection de pays dans la partie temporelle (pays principal + pays de comparaison).
 
 ## Interactions graphiques
 
-En plus des contrôles interactifs, les graphiques intègrent des interactions offertes par Plotly :
+En complément des filtres, les graphiques intègrent les interactions natives de Plotly, notamment :
 * **Hover** pour afficher les valeurs exactes (pays, année, pourcentage, score).
 * **Zoom** pour examiner des régions spécifiques.
 * **Pan** sur les graphiques temporels.
 * **Sélection** directe de séries via la légende (clic pour montrer/cacher une ligne).
 
-Ces interactions rendent l’exploration beaucoup plus intuitive, sans nécessité de manipulations complexes ou de lecture d’un guide utilisateur.
+Ces interactions rendent l’exploration plus intuitive et facilitent l’interprétation sans nécessiter d’explications supplémentaires.
 
 ## Avantages du modèle interactif
 
 L’interactivité de l'application apporte plusieurs bénéfices comme :
-* Flexibilité : l'utilisateur construit sa propre exploration.
-* Adaptabilité : les mêmes visualisations peuvent illustrer des usages différents selon les réglages. Par exemple, les graphes d'analyses temporelles est une analyse de tendance interce lorsqu'un seul pays est sélectionné et peut devenir un outil comparative lorsqu'un deuxième pays est sélectionné.
-* Compréhension progressive : les interactions aident à révéler des motifs invisibles dans une vue statique.
+* Flexibilité : l'utilisateur construit sa propre exploration en fonction de ses besoins ou de ses hypothèses..
+* Adaptabilité : les mêmes visualisations peuvent illustrer des usages différents selon les réglages. Par exemple, les graphiques temporelles montrent des tendances interne lorsqu'un seul pays est sélectionné et peuvent devenir des outils comparative lorsqu'un deuxième pays est sélectionné.
+* Compréhension progressive : les différentes interactions permettent de révéler des motifs qui ne seraient pas visibles dans des visualisations statiques.
 
 # Critique des outils utilisés
 
