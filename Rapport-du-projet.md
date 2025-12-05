@@ -167,7 +167,35 @@ Cette représentation est utile pour :
 
 Elle sert ainsi de synthèse visuelle pour identifier les principales associations entre variables, en complément des analyses corrélatives détaillées réalisées dans les graphiques précédents.
 
+## Synthèse
+
+L’ensemble des représentations forme un dispositif visuel permettant d’explorer les données sous plusieurs angles complémentaires :
+* Où les troubles sont les plus présents (carte).
+* Comment ils évoluent dans le temps (line charts).
+* Quels pays se distinguent (bar charts top/bottom countries, radar chart).
+* Quelles relations existent entre les facteurs (partie corrélation).
+
 # Présentation et interaction
+
+L’application repose sur une interface interactive permettant aux utilisateurs d’explorer les données de manière flexible et guidée. La structure générale du tableau de bord a été conçue pour rester lisible tout en proposant un plusieurs possibilités d’analyse. L’approche privilégiée est progressive. L’utilisateur commence par une vue globale, puis peut affiner l’exploration en suivant le "fil rouge" naturellement proposé et en manipulant différents filtres, comparaisons et graphiques.
+
+## Structure générale de l'application
+L’interface est divisée en plusieurs sections thématiques proposés dans un ordre ascendant du niveau de détail que ces sections mettent en valeur.
+
+1. Vue mondiale des troubles psychologiques
+* > Carte interactive et sélection de troubles / années.
+2. Analyse comparative entre régions et groupes socio-économiques
+* > Bar charts de moyennes par continent et par niveau de revenu.
+* > Mise en avant des pays les plus et les moins affectés.
+3. Analyse temporelle détaillée par pays
+* > Sélection d’un pays principal et optionnellement d’un pays de comparaison.
+* > Affichage des tendances temporelles pour un ou plusieurs troubles.
+4. Comparaison multidimensionnelle
+* > Radar chart synthétisant divers indicateurs socio-économiques.
+5. Étude des corrélations globales
+* > Scatter plots par indicateur externe.
+* > Évolution temporelle des coefficients de corrélation.
+* > Matrice de corrélation.
 
 # Critique des outils utilisés
 
