@@ -183,10 +183,10 @@ L’application repose sur une interface interactive permettant aux utilisateurs
 L’interface est divisée en plusieurs sections thématiques proposés dans un ordre ascendant du niveau de détail que ces sections mettent en valeur.
 
 1. Vue mondiale des troubles psychologiques
-> Carte interactive et sélection de troubles / années.
+> * Carte interactive et sélection de troubles / années.
 2. Analyse comparative entre régions et groupes socio-économiques
-> Bar charts de moyennes par continent et par niveau de revenu.
-> Mise en avant des pays les plus et les moins affectés.
+> * Bar charts de moyennes par continent et par niveau de revenu.
+> * Mise en avant des pays les plus et les moins affectés.
 3. Analyse temporelle détaillée par pays
 > Sélection d’un pays principal et optionnellement d’un pays de comparaison.
 > Affichage des tendances temporelles pour un ou plusieurs troubles.
