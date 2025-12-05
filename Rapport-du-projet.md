@@ -129,11 +129,43 @@ Les lignes colorées permettent de suivre simultanément plusieurs pays et facil
 
 ## Diagramme radar
 
-Le radar chart permet la comparaison multidimensionnelle des pays. Le radar chart synthétise plusieurs indicateurs socio-économiques et lié à la santé mentale. Cette représentation permet de montrer le "profil" structurel de chaque pays et les comparer entre pays.
-
-Le radar chart permet une comparaison multidimensionnelle entre pays en synthétisant plusieurs indicateurs socio-économiques et sanitaires. Cette représentation offre une vue d’ensemble du profil structurel de chaque pays en mettant en évidence leurs valeurs relatives sur différentes dimensions.
+Le radar chart permet la comparaison multidimensionnelle des pays. Le radar chart synthétise plusieurs indicateurs socio-économiques et lié à la santé mentale. Cette représentation permet de montrer le profil structurel de chaque pays et les comparer entre pays.
 
 Le radar chart est adapté pour comparer visuellement deux pays, car il montre immédiatement leurs similarités, leurs différences et leurs éventuels déséquilibres entre dimensions.
+
+## Scatter plots de corrélation
+
+Plusieurs scatter plots représentent la relation entre l’indice global des troubles mentaux et différents indicateurs externes (taux de chômage, liberté humaine, consommation d’alcool, inégalités de genre).
+
+Ce type de graphique permet de détecter d’éventuels motifs, tels que des regroupements de pays, des cas atypiques et des tendances générales. Une droite de régression linéaire est superposée afin de visualiser plus clairement la direction et la force de la corrélation.
+
+Bien que ces graphiques puissent être compliqués à interpréter, ils constituent une représentation efficace pour explorer des relations potentielles, sans toutefois impliquer de lien causal.
+
+## Analyse temporelle des corrélations
+
+L'Analyse temporelle des corrélations est présenté sous forme d'un graphique complémentaire qui met en valeur l’évolution dans le temps des coefficients de corrélation entre l’indice global des troubles mentaux et les indicateurs externes.
+
+Ce graphique permet :
+* D’observer la stabilité ou la variabilité des relations dans le temps, en mettant en évidence si certains liens se renforcent au fil des années.
+* D’identifier des potentiels points de bascules. C’est-à-dire des périodes où la direction ou l’intensité de la corrélation change significativement.
+* De comparer plusieurs corrélations sur un même axe normalisé. 
+
+L’utilisation de lignes colorées permet une lecture immédiate et la différenciation des différentes évolutions.
+
+## Matrice de corrélation
+
+La heatmap finale propose une représentation globale des relations entre plusieurs dimensions du jeu de données, notamment :
+* Les différents troubles psychologiques (anxiété, dépression, schizophrénie, etc.).
+* Les indicateurs socio-économiques externes.
+
+La couleur encode simultanément la direction et la force de la corrélation. 
+
+Cette représentation est utile pour :
+* Condenser un grand volume d’information dans un espace compacté.
+* Mettre en évidence des motifs structurels, tels que des regroupements de variables fortement liées entre elles. 
+* Faciliter une lecture comparative rapide des relations sans exiger d’interprétation graphique complexe.
+
+Elle sert ainsi de synthèse visuelle pour identifier les principales associations entre variables, en complément des analyses corrélatives détaillées réalisées dans les graphiques précédents.
 
 # Présentation et interaction
 
