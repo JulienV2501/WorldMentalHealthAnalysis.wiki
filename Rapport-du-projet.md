@@ -188,14 +188,14 @@ L’interface est divisée en plusieurs sections thématiques proposés dans un 
 > * Bar charts de moyennes par continent et par niveau de revenu.
 > * Mise en avant des pays les plus et les moins affectés.
 3. Analyse temporelle détaillée par pays
-> Sélection d’un pays principal et optionnellement d’un pays de comparaison.
-> Affichage des tendances temporelles pour un ou plusieurs troubles.
+> * Sélection d’un pays principal et optionnellement d’un pays de comparaison.
+> * Affichage des tendances temporelles pour un ou plusieurs troubles.
 4. Comparaison multidimensionnelle
-> Radar chart synthétisant divers indicateurs socio-économiques.
+> * Radar chart synthétisant divers indicateurs socio-économiques.
 5. Étude des corrélations globales
-> Scatter plots par indicateur externe.
-> Évolution temporelle des coefficients de corrélation.
-> Matrice de corrélation.
+> * Scatter plots par indicateur externe.
+> * Évolution temporelle des coefficients de corrélation.
+> * Matrice de corrélation.
 
 # Critique des outils utilisés
 
