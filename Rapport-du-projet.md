@@ -20,15 +20,18 @@ Bien que l'application ait été pensée pour rester simple et lisible, une cert
 
 # Etat de l'art
 
-Plusieurs initiatives proposent déjà des visualisations interactives sur la santé mentale à l’échelle mondiale, souvent à partir des mêmes sources de données que celles utilisées dans ce projet. 
+Plusieurs applications proposent déjà des visualisations ou tableaux de bords dédiés à la santé mentale à l’échelle mondiale, s’appuyant souvent sur les mêmes sources de données que celles utilisées dans ce projet.
 
-La plateforme Our World in Data (OWID) consacre notamment une page entière à la santé mentale, avec de nombreux graphiques interactifs sur la prévalence des troubles psychologiques <a href="#ref1">[1]</a>. OWID propose entre autre des cartes et séries temporelles de prévalence pour différents troubles, ainsi que quelques graphiques croisant santé mentale et contexte économique, par exemple prévalence des troubles dépressifs ou anxieux en fonction du PIB par habitant. Ces éléments se rapprochent fortement de l’objectif de ce projet, dans la mesure où ils exploitent le même type de données (prévalence standardisée par pays) et introduisent déjà une première dimension de contexte socio-économique.
+La plateforme Our World in Data (OWID) consacre par exemple une page complète à la santé mentale, avec de nombreux graphiques interactifs sur la prévalence des troubles psychologiques <a href="#ref1">[1]</a>. OWID propose notamment des cartes et séries temporelles de prévalence pour différents troubles psychologiques, ainsi que quelques visualisations qui montrent le lien entre santé mentale et certains facteurs économique comme le PIB par habitant. Ces visualisations constituent une référence pour l’accès aux données et l’analyse descriptive globale.
 
-D’autres acteurs institutionnels proposent des tableaux de bord qui montre l’évolution d’indicateurs officiels comme c'est le cas pour le page Countdown for Global Mental Health 2030 de l’UNICEF <a href="#ref2">[2]</a> qui rassemble des indicateurs de santé mentale pour différents pays, avec une interface interactive plutôt pensée pour un contexte politique.
+De son côté, l’initiative Countdown for Global Mental Health 2030 <a href="#ref2">[2]</a>, portée notamment par l’UNICEF, propose un tableau de bord interactif rassemblant un ensemble d’indicateurs liés à la santé mentale, aux politiques publiques et aux ressources disponibles. Cette outil vise principalement un usage politique.
 
-Bien que ces plateformes montrent qu’il existe déjà de nombreuses visualisations sur la santé mentale mondiale, elles présentent plusieurs limites par rapport à l’objectif spécifique de ce projet:
-- Les tableaux de bord existants sont principalement conçus pour le suivi d’indicateurs de politique de santé (ressources, couverture, plans nationaux), plutôt que pour l’analyse visuelle des relations entre prévalence des troubles et un ensemble de facteurs socio-économiques externes.
-- Les visualisations sont souvent centrées sur un seul type de contexte à la fois (par exemple : prévalence vs PIB par habitant), sans combiner plusieurs indicateurs socio-économiques dans un même environnement exploratoire.
+Bien que ces applications fournissent déjà un accès riche et accessible aux données, elles présentent certaines limites au regard de l’objectif spécifique de ce projet :
+- Les visualisations sont souvent orientées vers le suivi d’indicateurs ou de politiques de santé publique, plutôt que vers une analyse exploratoire qui combine simultanément plusieurs facteurs socio-économiques.
+- Les visualisations sont souvent centrées sur un seul type de contexte à la fois et ne combinent pas toujours plusieurs indicateurs socio-économiques dans un même environnement exploratoire.
+- Les approches proposent principalement la description générale plutôt que l’exploration interactive détaillée, notamment pour les corrélations ou la visualisation simultanée de profils multidimensionnels.
+
+Ainsi, le présent projet vise à se distinguer en proposant une plateforme interactive centrée sur l’analyse visuelle exploratoire, permettant à l’utilisateur de naviguer entre plusieurs niveaux de détail : vue mondiale, comparaison régionale, analyse temporelle, profils multidimensionnels et relations potentielles avec différents indicateurs externes. L’objectif n’est pas de remplacer les visualisations existantes, mais de les compléter en offrant une exploration plus ciblée.
 
 # Choix des données
 
