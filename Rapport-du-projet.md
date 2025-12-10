@@ -219,12 +219,24 @@ En complément des filtres, les graphiques intègrent les interactions natives d
 
 Ces interactions rendent l’exploration plus intuitive et facilitent l’interprétation sans nécessiter d’explications supplémentaires.
 
-## Avantages du modèle interactif
+## Avantages
 
 L’interactivité de l'application apporte plusieurs bénéfices comme :
-* Flexibilité : l'utilisateur construit sa propre exploration en fonction de ses besoins ou de ses hypothèses..
+* Flexibilité : l'utilisateur construit sa propre exploration en fonction de ses besoins ou de ses hypothèses.
 * Adaptabilité : les mêmes visualisations peuvent illustrer des usages différents selon les réglages. Par exemple, les graphiques temporelles montrent des tendances interne lorsqu'un seul pays est sélectionné et peuvent devenir des outils comparative lorsqu'un deuxième pays est sélectionné.
 * Compréhension progressive : les différentes interactions permettent de révéler des motifs qui ne seraient pas visibles dans des visualisations statiques.
+
+# Accessibilité
+
+L’accessibilité est un point important pour la conception de l’application. L’objectif est de permettre à un public large, incluant des utilisateurs peu familiers avec les outils d'analyse de données, d’explorer les données de manière fluide et compréhensible.
+
+Les contrôles interactifs (dropdowns, sliders, sélecteurs, ...) sont limités au strict nécessaire et présentés de manière simple dans l’ensemble de l’application. Les choix proposés restent explicites et les interactions ne nécessitent pas de connaissances techniques avancées. En effet, l’utilisateur peut découvrir progressivement les fonctionnalités simplement en manipulant les éléments visuels.
+
+La structure de l’application a été pensée pour accompagner l’utilisateur étape par étape, comme indiqué dans les sections précédentes. Des titres clairs et des descriptions concises introduisent chaque section afin d’expliquer ce qui est visualisé et dans quel but. Ce guidage textuel permet de réduire la charge cognitive tout en améliorant l'interprétation des graphiques.
+
+Un effort a été apporté au choix des couleurs. Les palettes utilisées ont été sélectionnées pour garantir une bonne lisibilité pour les personnes atteintes de daltonisme. De plus,  les encodages visuels ne reposent jamais uniquement sur la couleur, la forme des marqueurs, la position ou des annotations viennent compléter l’information.
+
+Ainsi, même si l’application s’adresse en priorité à des utilisateurs familiers avec l’analyse de données, les choix de conception permettent d’améliorer l’accessibilité pour un public plus large, tout en garantissant une consultation cohérente.
 
 # Critique des outils utilisés
 
@@ -243,6 +255,12 @@ Ainsi, la faible variation des données dans le temps limite l’usage de certai
 Dans les datasets complémentaires, certains pays ne donnent pas d'indication sur tous les indices socio-économique avancés et par conséquent rendent certaines figures telles que le radar chart incomplètes. Toutefois, même si ceci ne met pas en valeur la visualisation en elle-même, cela reflète tout de même une information essentielle pour les lecteurs, à savoir l'inégalité dans la collecte des données entre les pays.
 
 # Conclusion
+
+Ce projet propose une application interactive permettant d’explorer visuellement l’évolution mondiale des troubles de santé mentale et leurs relations avec plusieurs indicateurs socio-économiques. Grâce à une combinaison de graphiques tels qu'une carte, des séries temporelles, une comparaison multidimensionnelle et des analyses corrélatives, l’outil offre une vue globale et progressive des données.
+
+Comme mentionné, l’objectif de l'application n’est pas de tirer des conclusions causales, mais de fournir un environnement d’exploration permettant d’identifier des tendances, des différences entre pays et des pistes d’analyse.
+
+Enfin, le projet met en évidence certaines limites des données, comme la faible variabilité temporelle ou l’absence de valeurs pour certains pays. Ces éléments constituent pistes d’amélioration pour des futurs travaux, qui pourraient par exemple intégrer d’autres indicateurs ou approfondir certaines dimensions de ceux qui sont proposés.
 
 # Références
 
