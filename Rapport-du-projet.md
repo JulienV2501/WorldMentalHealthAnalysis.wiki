@@ -54,6 +54,24 @@ Ce dataset a été retenu comme source principale car il présente plusieurs ava
 - Une variété de troubles bien définis.
 - Une source initiale (IHME) fiable et reconnue scientifiquement.
 
+## Indice Global : Global Mental Health Index
+
+L'indice global de santé mentale (Global Mental Health Index) est une donnée composite calculée à partir des cinq troubles psychologiques présents dans le dataset principal. L'algorithme implémenté procède en deux étapes :
+
+1. **Normalisation Min-Max** : Chaque trouble psychologique est normalisé individuellement sur l'ensemble des données (tous pays, toutes années confondus) selon la formule :
+   ```
+   valeur_normalisée = (valeur - min) / (max - min)
+   ```
+   Cette normalisation transforme toutes les valeurs dans l'intervalle [0, 1], où 0 représente la valeur minimale observée et 1 la valeur maximale.
+
+2. **Agrégation par moyenne arithmétique** : Les cinq valeurs normalisées sont sommées puis divisées par 5 pour obtenir un indice global :
+   ```
+   global_mental_disorders = (depression_norm + anxiety_norm + bipolar_norm +
+                               eating_norm + schizo_norm) / 5
+   ```
+Cet indice synthétise ces dimensions de santé mentale en une mesure globale, permettant des comparaisons internationales réalistes où chaque trouble contribue également au score (évitant la domination de troubles plus prévalents comme l'anxiété). Il simplifie l'analyse des corrélations avec des facteurs socio-économiques en offrant un point d'ancrage global plutôt que cinq analyses séparées, tout en préservant la possibilité d'examiner chaque trouble individuellement. L'approche par moyenne simple après normalisation privilégie la lisibilité directe : un score élevé indique des valeurs élevées sur l'ensemble des troubles, facilitant l'identification de tendances générales.
+
+
 ## Données complémentaires
 
 ### Taux de chômage
