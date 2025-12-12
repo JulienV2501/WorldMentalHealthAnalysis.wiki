@@ -258,6 +258,20 @@ Ainsi, même si l’application s’adresse en priorité à des utilisateurs fam
 
 # Critique des outils utilisés
 
+Si les technologies utilisées nous permettent en grande majorité de répondre aux objectifs de visualisations souhaités, certaines contraintes techniques mènent à des choix sous-optimaux :
+
+**Taille de la carte choroplèthe**
+
+La carte mondiale occupe actuellement une portion relativement modeste de l'interface. Étant l'élément central de la première section et le point d'entrée naturel pour l'exploration géographique, elle mériterait davantage d'espace vertical pour améliorer la lisibilité des petits pays et faciliter l'identification des patterns régionaux. Une carte plus imposante renforcerait son rôle de visualisation principale.
+
+**Hiérarchie visuelle non intentionnelle des graphiques par agrégation**
+
+Les graphiques de moyennes par continent et par groupe de revenu utilisent des thèmes de couleurs pastel. Bien que ce choix réponde à des contraintes d'accessibilité (daltonisme), la palette du graphe de revenus présente une saturation légèrement supérieure, créant un contraste visuel légèrement marqué. Cette différence attire inconsciemment l'attention vers le graphique de droite (revenus) au détriment de celui de gauche (continents), suggérant une hiérarchie d'importance qui n'était pas voulue. Les deux axes d'analyse devraient bénéficier d'un poids visuel équivalent.
+
+**Limitation des sliders pour la perception temporelle**
+
+Les sliders temporels permettent une exploration granulaire année par année, mais fragmentent la perception de l'évolution globale. L'utilisateur doit manipuler activement le contrôle et mémoriser mentalement les changements observés, ce qui complique la détection de tendances à long terme. Contrairement aux graphiques en séries temporelles présents ailleurs dans l'application (qui offrent une vue d'ensemble immédiate), les sliders privilégient la précision ponctuelle au détriment de la vision temporelle. L'ajout d'animations automatiques ou de visualisations complémentaires pourrait pallier cette limitation.
+
 # Limites des données
 
 ## Manque de variabilité dans les données
